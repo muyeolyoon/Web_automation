@@ -1,0 +1,47 @@
+{
+  "name": "anypointmedia-rpa",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:debug": "playwright test --debug",
+    "test:adbuddy": "playwright test --project=adbuddy-new-home-public --project=adbuddy-new-home-auth --project=adbuddy-new-public --project=adbuddy-new-setup --project=adbuddy-new-smoke",
+    "test:adbuddy:qa": "cross-env PLAYWRIGHT_ENV=qa playwright test --project=adbuddy-new-home-public --project=adbuddy-new-home-auth --project=adbuddy-new-public --project=adbuddy-new-setup --project=adbuddy-new-smoke",
+    "test:adbuddy:prod": "cross-env PLAYWRIGHT_ENV=prod playwright test --project=adbuddy-new-home-public --project=adbuddy-new-home-auth --project=adbuddy-new-public --project=adbuddy-new-setup --project=adbuddy-new-smoke",
+    "test:adbuddy:home": "playwright test --project=adbuddy-new-home-public --project=adbuddy-new-setup --project=adbuddy-new-home-auth",
+    "test:adbuddy:legacy": "cross-env PLAYWRIGHT_ENV=qa playwright test --config=playwright.adbuddy-legacy.config.js",
+    "test:advertisers": "cross-env PLAYWRIGHT_ENV=qa playwright test --config=playwright.advertisers.config.js",
+    "test:advertisers:prod": "cross-env PLAYWRIGHT_ENV=prod playwright test --config=playwright.advertisers.config.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kim-hyunjoonge/test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kim-hyunjoonge/test/issues"
+  },
+  "homepage": "https://github.com/kim-hyunjoonge/test#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "archiver": "^7.0.1",
+    "cross-env": "^7.0.3",
+    "dotenv": "^17.3.1",
+    "playwright": "^1.55.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@agentdeskai/browser-tools-server": "^1.2.0",
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "@types/node": "^24.7.2",
+    "csv-parse": "^6.1.0",
+    "imap": "^0.8.19",
+    "mailparser": "^3.6.5",
+    "playwright-core": "^1.55.0",
+    "zod": "^3.25.76"
+  },
+  "description": ""
+}

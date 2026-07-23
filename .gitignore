@@ -1,0 +1,14 @@
+﻿# Web automation
+node_modules/
+__pycache__/
+*.py[cod]
+auth-*.json
+!auth-*.example.json
+.env
+.env.qa
+.env.prod
+test-results/
+test_results/
+test_results_web/
+.playwright-mcp/
+playwright/.cache/
